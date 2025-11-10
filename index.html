@@ -1,0 +1,944 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Philadelphia Wound Care - Advanced Mobile Wound Care at Your Doorstep</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#1B2B4D',secondary:'#D4AF37'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32xl','full':'9999px','button':'8px'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Lato:wght@300;400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:where([class^="ri-"])::before { content: "\f3c2"; }
+.hero-bg {
+background: linear-gradient(135deg, rgba(27, 43, 77, 0.95) 0%, rgba(27, 43, 77, 0.85) 50%, rgba(74, 184, 227, 0.1) 100%),
+url('https://readdy.ai/api/search-image?query=modern%20medical%20professional%20providing%20wound%20care%20treatment%20to%20elderly%20patient%20in%20comfortable%20home%20setting%2C%20clean%20white%20medical%20equipment%2C%20soft%20natural%20lighting%2C%20professional%20healthcare%20environment%20with%20warm%20atmosphere%2C%20medical%20technology%20and%20compassionate%20care%2C%20realistic%20photography%20style&width=1920&height=1080&seq=hero001&orientation=landscape');
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+}
+.chat-bubble {
+animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+0%, 100% { transform: translateY(0px); }
+50% { transform: translateY(-10px); }
+}
+.typing-animation {
+overflow: hidden;
+border-right: 2px solid #4AB8E3;
+white-space: nowrap;
+animation: typing 3s steps(40, end), blink-caret 0.75s step-end infinite;
+}
+@keyframes typing {
+from { width: 0; }
+to { width: 100%; }
+}
+@keyframes blink-caret {
+from, to { border-color: transparent; }
+50% { border-color: #4AB8E3; }
+}
+.hexagon {
+clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+transition: all 0.3s ease;
+}
+.hexagon:hover {
+transform: scale(1.1) rotate(5deg);
+}
+.nav-overlay {
+background: linear-gradient(135deg, rgba(27, 43, 77, 0.98) 0%, rgba(74, 184, 227, 0.95) 100%);
+backdrop-filter: blur(10px);
+}
+.service-card {
+transition: all 0.3s ease;
+backdrop-filter: blur(10px);
+}
+.service-card:hover {
+transform: translateY(-8px);
+box-shadow: 0 20px 40px rgba(27, 43, 77, 0.15);
+}
+.chat-message {
+animation: slideIn 0.5s ease-out;
+}
+@keyframes slideIn {
+from { opacity: 0; transform: translateX(-20px); }
+to { opacity: 1; transform: translateX(0); }
+}
+.pulse-dot {
+animation: pulse 2s infinite;
+}
+@keyframes pulse {
+0%, 100% { opacity: 1; }
+50% { opacity: 0.5; }
+}
+</style>
+</head>
+<body class="bg-white font-['Inter'] text-gray-900">
+<!-- Navigation -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<div class="flex items-center">
+<img src="https://static.readdy.ai/image/02fde3b4eac2bf00b6cd4027ed670d09/47e24ea526b3029546f9a5f889a0d9d8.png" alt="Philadelphia Wound Care" class="h-12 w-auto">
+</div>
+<div class="hidden lg:flex items-center space-x-8">
+<a href="#home" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+<div class="relative group">
+<button class="flex items-center text-gray-700 hover:text-primary transition-colors">
+Services
+<div class="w-4 h-4 flex items-center justify-center ml-1">
+<i class="ri-arrow-down-s-line"></i>
+</div>
+</button>
+<div class="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+<div class="p-4 space-y-3">
+<a href="#services" class="block text-sm text-gray-700 hover:text-primary transition-colors">Home Wound Care</a>
+<a href="#services" class="block text-sm text-gray-700 hover:text-primary transition-colors">Allograft & Regenerative Therapy</a>
+<a href="#services" class="block text-sm text-gray-700 hover:text-primary transition-colors">Diabetic Foot Ulcers</a>
+<a href="#services" class="block text-sm text-gray-700 hover:text-primary transition-colors">Pressure Ulcers</a>
+<a href="#services" class="block text-sm text-gray-700 hover:text-primary transition-colors">Post-Surgical Wound Care</a>
+</div>
+</div>
+</div>
+<a href="#providers" class="text-gray-700 hover:text-primary transition-colors">For Providers</a>
+<a href="#resources" class="text-gray-700 hover:text-primary transition-colors">Patient Resources</a>
+<a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="bg-secondary text-white px-6 py-2 !rounded-button hover:bg-secondary/90 transition-colors whitespace-nowrap">
+Call Now: (215) 555-CARE
+</button>
+<button id="nav-toggle" class="lg:hidden w-8 h-8 flex items-center justify-center">
+<i class="ri-menu-3-line text-xl"></i>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- Mobile Navigation Overlay -->
+<div id="nav-overlay" class="fixed inset-0 z-40 nav-overlay opacity-0 invisible transition-all duration-500">
+<div class="flex flex-col items-center justify-center h-full space-y-8 text-white">
+<a href="#home" class="text-2xl font-light hover:text-secondary transition-colors">Home</a>
+<a href="#services" class="text-2xl font-light hover:text-secondary transition-colors">Services</a>
+<a href="#providers" class="text-2xl font-light hover:text-secondary transition-colors">For Providers</a>
+<a href="#resources" class="text-2xl font-light hover:text-secondary transition-colors">Patient Resources</a>
+<a href="#contact" class="text-2xl font-light hover:text-secondary transition-colors">Contact</a>
+</div>
+</div>
+<!-- Hero Section -->
+<section id="home" class="hero-bg min-h-screen flex items-center relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<!-- Left Content -->
+<div class="text-white space-y-8">
+<div class="space-y-4">
+<h1 class="text-5xl lg:text-6xl font-['Lato'] font-black leading-tight">
+<span class="typing-animation block">Advanced Mobile</span>
+<span class="text-secondary">Wound Care</span>
+</h1>
+<p class="text-xl lg:text-2xl font-light">At Your Doorstep</p>
+</div>
+<p class="text-lg lg:text-xl leading-relaxed opacity-90">
+We bring hospital-level wound care and regenerative therapy directly to your home or facility.
+Medicare-covered treatments with HIPAA-compliant care.
+</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-secondary text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-secondary/90 transition-colors whitespace-nowrap">
+Request a Home Visit
+</button>
+<button class="border-2 border-white text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-white hover:text-primary transition-colors whitespace-nowrap">
+Refer a Patient
+</button>
+</div>
+<!-- Trust Badges -->
+<div class="flex items-center space-x-6 pt-8">
+<div class="flex items-center space-x-2">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-shield-check-fill text-secondary text-xl"></i>
+</div>
+<span class="text-sm font-medium">HIPAA Compliant</span>
+</div>
+<div class="flex items-center space-x-2">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-heart-pulse-fill text-secondary text-xl"></i>
+</div>
+<span class="text-sm font-medium">Medicare Covered</span>
+</div>
+<div class="flex items-center space-x-2">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-award-fill text-secondary text-xl"></i>
+</div>
+<span class="text-sm font-medium">PA Licensed</span>
+</div>
+</div>
+</div>
+<!-- Right Side - AI Chat Interface -->
+<div class="lg:flex justify-end hidden">
+<div class="bg-white rounded-2xl shadow-2xl w-full max-w-md overflow-hidden">
+<!-- Chat Header -->
+<div class="bg-primary text-white p-4 flex items-center space-x-3">
+<div class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center">
+<i class="ri-robot-2-fill text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold">AI Wound Care Assistant</h3>
+<div class="flex items-center space-x-2 text-sm opacity-90">
+<div class="w-2 h-2 bg-green-400 rounded-full pulse-dot"></div>
+<span>Online & HIPAA Secure</span>
+</div>
+</div>
+</div>
+<!-- Chat Messages -->
+<div class="p-4 space-y-4 h-96 overflow-y-auto bg-gray-50">
+<div class="chat-message">
+<div class="bg-gray-200 rounded-lg p-3 max-w-xs">
+<p class="text-sm">Hello! I'm here to help with your wound care needs. Can I assist you today?</p>
+</div>
+</div>
+<div class="chat-message flex justify-end">
+<div class="bg-secondary text-white rounded-lg p-3 max-w-xs">
+<p class="text-sm">Yes, I have a wound that won't heal.</p>
+</div>
+</div>
+<div class="chat-message">
+<div class="bg-gray-200 rounded-lg p-3 max-w-xs">
+<p class="text-sm">I understand your concern. How long have you had this wound?</p>
+</div>
+</div>
+<div class="chat-message flex justify-end">
+<div class="bg-secondary text-white rounded-lg p-3 max-w-xs">
+<p class="text-sm">About 5 weeks now.</p>
+</div>
+</div>
+<div class="chat-message">
+<div class="bg-gray-200 rounded-lg p-3 max-w-xs">
+<p class="text-sm">What size is the wound and what caused it?</p>
+</div>
+</div>
+<div class="chat-message flex justify-end">
+<div class="bg-secondary text-white rounded-lg p-3 max-w-xs">
+<p class="text-sm">It's related to my diabetes.</p>
+</div>
+</div>
+<div class="chat-message">
+<div class="bg-gray-200 rounded-lg p-3 max-w-xs">
+<p class="text-sm">I can help you upload a photo for assessment. This information is protected by HIPAA.</p>
+<div class="mt-2 p-2 border-2 border-dashed border-gray-300 rounded text-center">
+<div class="w-6 h-6 flex items-center justify-center mx-auto mb-1">
+<i class="ri-upload-cloud-2-line text-gray-400"></i>
+</div>
+<span class="text-xs text-gray-500">Upload Photo</span>
+</div>
+</div>
+</div>
+<div class="chat-message">
+<div class="bg-gray-200 rounded-lg p-3 max-w-xs">
+<p class="text-sm">Photo received. What insurance do you have?</p>
+</div>
+</div>
+<div class="chat-message flex justify-end">
+<div class="bg-secondary text-white rounded-lg p-3 max-w-xs">
+<p class="text-sm">Medicare Part B</p>
+</div>
+</div>
+<div class="chat-message">
+<div class="bg-gray-200 rounded-lg p-3 max-w-xs">
+<p class="text-sm">Great! Medicare covers allografts for non-healing wounds. I can schedule a no-cost visit for you.</p>
+<button class="mt-2 bg-secondary text-white px-4 py-2 rounded text-xs hover:bg-secondary/90 transition-colors">
+Schedule Visit
+</button>
+</div>
+</div>
+</div>
+<!-- Chat Input -->
+<div class="p-4 border-t border-gray-200">
+<div class="flex space-x-2">
+<input type="text" placeholder="Type your message..." class="flex-1 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-secondary">
+<button class="bg-secondary text-white px-4 py-2 !rounded-button hover:bg-secondary/90 transition-colors">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-send-plane-fill"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Chat Bubble for Mobile -->
+<div class="lg:hidden fixed bottom-6 right-6 z-30">
+<button id="mobile-chat-toggle" class="chat-bubble bg-secondary text-white w-16 h-16 rounded-full shadow-lg flex items-center justify-center">
+<i class="ri-chat-4-fill text-2xl"></i>
+</button>
+</div>
+</section>
+<!-- Trust Icons Hexagonal Grid -->
+<section class="py-16 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-12">
+<h2 class="text-3xl font-['Lato'] font-bold text-primary mb-4">Trusted Healthcare Excellence</h2>
+<p class="text-lg text-gray-600">Certified, compliant, and committed to your healing</p>
+</div>
+<div class="flex justify-center items-center space-x-8">
+<div class="hexagon w-24 h-24 bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+<div class="text-white text-center">
+<div class="w-8 h-8 flex items-center justify-center mx-auto mb-1">
+<i class="ri-shield-check-fill text-xl"></i>
+</div>
+<span class="text-xs font-semibold">HIPAA</span>
+</div>
+</div>
+<div class="hexagon w-24 h-24 bg-gradient-to-br from-secondary to-primary flex items-center justify-center">
+<div class="text-white text-center">
+<div class="w-8 h-8 flex items-center justify-center mx-auto mb-1">
+<i class="ri-heart-pulse-fill text-xl"></i>
+</div>
+<span class="text-xs font-semibold">Medicare</span>
+</div>
+</div>
+<div class="hexagon w-24 h-24 bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+<div class="text-white text-center">
+<div class="w-8 h-8 flex items-center justify-center mx-auto mb-1">
+<i class="ri-award-fill text-xl"></i>
+</div>
+<span class="text-xs font-semibold">Licensed</span>
+</div>
+</div>
+<div class="hexagon w-24 h-24 bg-gradient-to-br from-secondary to-primary flex items-center justify-center">
+<div class="text-white text-center">
+<div class="w-8 h-8 flex items-center justify-center mx-auto mb-1">
+<i class="ri-time-fill text-xl"></i>
+</div>
+<span class="text-xs font-semibold">24/7</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Summary -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div>
+<img src="https://readdy.ai/api/search-image?query=professional%20medical%20team%20led%20by%20experienced%20wound%20care%20physician%20Dr%20John%20Curtis%20in%20modern%20medical%20office%20setting%2C%20confident%20healthcare%20professionals%20in%20white%20coats%20with%20medical%20equipment%2C%20clean%20professional%20environment%20with%20natural%20lighting%2C%20realistic%20medical%20photography&width=600&height=400&seq=about001&orientation=landscape"
+alt="Medical Team" class="rounded-2xl shadow-lg object-cover w-full h-80">
+</div>
+<div class="space-y-6">
+<h2 class="text-4xl font-['Lato'] font-bold text-primary">Excellence in Mobile Wound Care</h2>
+<p class="text-lg text-gray-600 leading-relaxed">
+Led by Dr. John F. Curtis IV, MD, our specialized team brings decades of wound care expertise directly to your location.
+We combine advanced allograft therapies with compassionate care, ensuring optimal healing outcomes in the comfort of your home.
+</p>
+<p class="text-lg text-gray-600 leading-relaxed">
+Our mobile approach eliminates transportation barriers while providing hospital-quality treatment.
+With Medicare coverage and HIPAA-compliant protocols, we make advanced wound care accessible and secure.
+</p>
+<button class="bg-primary text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">
+Learn More About Our Team
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid with Interactive Body Diagram -->
+<section id="services" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-['Lato'] font-bold text-primary mb-6">Comprehensive Wound Care Services</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Specialized treatments for all types of wounds, delivered with cutting-edge technology and compassionate care
+</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Home Wound Care -->
+<div class="service-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl">
+<div class="w-16 h-16 bg-gradient-to-br from-primary to-secondary rounded-2xl flex items-center justify-center mb-6">
+<i class="ri-home-heart-fill text-2xl text-white"></i>
+</div>
+<h3 class="text-2xl font-['Lato'] font-bold text-primary mb-4">Home Wound Care</h3>
+<p class="text-gray-600 mb-6 leading-relaxed">
+Professional wound assessment and treatment in the comfort of your home. Our mobile team brings hospital-grade equipment and expertise to you.
+</p>
+<button class="bg-secondary text-white px-6 py-3 !rounded-button font-semibold hover:bg-secondary/90 transition-colors whitespace-nowrap">
+Request Evaluation
+</button>
+</div>
+<!-- Allograft Therapy -->
+<div class="service-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl">
+<div class="w-16 h-16 bg-gradient-to-br from-secondary to-primary rounded-2xl flex items-center justify-center mb-6">
+<i class="ri-dna-fill text-2xl text-white"></i>
+</div>
+<h3 class="text-2xl font-['Lato'] font-bold text-primary mb-4">Allograft & Regenerative Therapy</h3>
+<p class="text-gray-600 mb-6 leading-relaxed">
+Advanced biological treatments using human tissue allografts to accelerate healing. Medicare-covered for qualifying patients.
+</p>
+<button class="bg-secondary text-white px-6 py-3 !rounded-button font-semibold hover:bg-secondary/90 transition-colors whitespace-nowrap">
+Learn More
+</button>
+</div>
+<!-- Diabetic Ulcers -->
+<div class="service-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl">
+<div class="w-16 h-16 bg-gradient-to-br from-primary to-secondary rounded-2xl flex items-center justify-center mb-6">
+<i class="ri-heart-pulse-fill text-2xl text-white"></i>
+</div>
+<h3 class="text-2xl font-['Lato'] font-bold text-primary mb-4">Diabetic Foot Ulcers</h3>
+<p class="text-gray-600 mb-6 leading-relaxed">
+Specialized care for diabetic wounds with focus on infection prevention and promoting healing to avoid complications.
+</p>
+<button class="bg-secondary text-white px-6 py-3 !rounded-button font-semibold hover:bg-secondary/90 transition-colors whitespace-nowrap">
+Get Treatment
+</button>
+</div>
+<!-- Pressure Ulcers -->
+<div class="service-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl">
+<div class="w-16 h-16 bg-gradient-to-br from-secondary to-primary rounded-2xl flex items-center justify-center mb-6">
+<i class="ri-wheelchair-fill text-2xl text-white"></i>
+</div>
+<h3 class="text-2xl font-['Lato'] font-bold text-primary mb-4">Pressure Ulcers</h3>
+<p class="text-gray-600 mb-6 leading-relaxed">
+Expert treatment for bedsores and pressure injuries with advanced wound care protocols and prevention strategies.
+</p>
+<button class="bg-secondary text-white px-6 py-3 !rounded-button font-semibold hover:bg-secondary/90 transition-colors whitespace-nowrap">
+Schedule Care
+</button>
+</div>
+<!-- Post-Surgical -->
+<div class="service-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl">
+<div class="w-16 h-16 bg-gradient-to-br from-primary to-secondary rounded-2xl flex items-center justify-center mb-6">
+<i class="ri-surgical-mask-fill text-2xl text-white"></i>
+</div>
+<h3 class="text-2xl font-['Lato'] font-bold text-primary mb-4">Post-Surgical Wound Care</h3>
+<p class="text-gray-600 mb-6 leading-relaxed">
+Comprehensive post-operative wound management to ensure proper healing and minimize complications after surgery.
+</p>
+<button class="bg-secondary text-white px-6 py-3 !rounded-button font-semibold hover:bg-secondary/90 transition-colors whitespace-nowrap">
+Start Care
+</button>
+</div>
+<!-- Emergency Care -->
+<div class="service-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl">
+<div class="w-16 h-16 bg-gradient-to-br from-secondary to-primary rounded-2xl flex items-center justify-center mb-6">
+<i class="ri-emergency-fill text-2xl text-white"></i>
+</div>
+<h3 class="text-2xl font-['Lato'] font-bold text-primary mb-4">Urgent Wound Care</h3>
+<p class="text-gray-600 mb-6 leading-relaxed">
+Rapid response for wound emergencies and complications. Same-day visits available for urgent situations.
+</p>
+<button class="bg-secondary text-white px-6 py-3 !rounded-button font-semibold hover:bg-secondary/90 transition-colors whitespace-nowrap">
+Call Now
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Coverage Area Interactive Map -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-['Lato'] font-bold text-primary mb-6">Service Coverage Area</h2>
+<p class="text-xl text-gray-600">Serving Philadelphia and surrounding counties with mobile wound care</p>
+</div>
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-8">
+<div class="space-y-6">
+<div class="flex items-start space-x-4">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+<i class="ri-map-pin-fill text-white text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-['Lato'] font-bold text-primary mb-2">Philadelphia County</h3>
+<p class="text-gray-600">Complete coverage throughout Philadelphia with same-day availability</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
+<i class="ri-map-pin-2-fill text-white text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-['Lato'] font-bold text-primary mb-2">Montgomery & Bucks Counties</h3>
+<p class="text-gray-600">Extended service to suburban communities with flexible scheduling</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+<i class="ri-road-map-fill text-white text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-['Lato'] font-bold text-primary mb-2">Delaware & Chester Counties</h3>
+<p class="text-gray-600">Comprehensive mobile services across the greater Philadelphia region</p>
+</div>
+</div>
+</div>
+<div class="bg-gray-50 rounded-2xl p-6">
+<h4 class="text-lg font-['Lato'] font-bold text-primary mb-4">Quick Response Times</h4>
+<div class="grid grid-cols-2 gap-4">
+<div class="text-center">
+<div class="text-3xl font-bold text-secondary">24hrs</div>
+<div class="text-sm text-gray-600">Standard Response</div>
+</div>
+<div class="text-center">
+<div class="text-3xl font-bold text-secondary">Same Day</div>
+<div class="text-sm text-gray-600">Emergency Care</div>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="bg-gray-100 rounded-2xl p-8 h-96 flex items-center justify-center"
+style="background-image: url('https://public.readdy.ai/gen_page/map_placeholder_1280x720.png'); background-size: cover; background-position: center;">
+<div class="bg-white/90 backdrop-blur-sm rounded-xl p-6 text-center">
+<div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-map-2-fill text-white text-2xl"></i>
+</div>
+<h3 class="text-xl font-['Lato'] font-bold text-primary mb-2">Interactive Coverage Map</h3>
+<p class="text-gray-600 mb-4">Click your area to connect with our AI assistant</p>
+<button class="bg-secondary text-white px-6 py-3 !rounded-button font-semibold hover:bg-secondary/90 transition-colors whitespace-nowrap">
+Check My Area
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- For Providers Section -->
+<section id="providers" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-['Lato'] font-bold text-primary mb-6">Healthcare Provider Portal</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Streamlined referral process for physicians, podiatrists, and home health agencies
+</p>
+</div>
+<div class="grid lg:grid-cols-2 gap-12">
+<!-- Referral Form -->
+<div class="bg-white rounded-2xl p-8 shadow-lg">
+<div class="flex items-center space-x-4 mb-8">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center">
+<i class="ri-user-add-fill text-white text-xl"></i>
+</div>
+<div>
+<h3 class="text-2xl font-['Lato'] font-bold text-primary">Patient Referral Form</h3>
+<p class="text-gray-600">HIPAA-compliant secure submission</p>
+</div>
+</div>
+<form class="space-y-6">
+<div class="grid md:grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Provider Name</label>
+<input type="text" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:border-secondary text-sm">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Practice/Facility</label>
+<input type="text" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:border-secondary text-sm">
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Patient Name</label>
+<input type="text" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:border-secondary text-sm">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Patient Phone</label>
+<input type="tel" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:border-secondary text-sm">
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Wound Description</label>
+<textarea rows="4" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:border-secondary text-sm"></textarea>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Upload Files (Face Sheet, Photos)</label>
+<div class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center hover:border-secondary transition-colors">
+<div class="w-12 h-12 flex items-center justify-center mx-auto mb-4">
+<i class="ri-upload-cloud-2-line text-3xl text-gray-400"></i>
+</div>
+<p class="text-gray-600 mb-2">Drop files here or click to upload</p>
+<p class="text-sm text-gray-500">HIPAA-secure file transfer</p>
+</div>
+</div>
+<button type="submit" class="w-full bg-primary text-white py-4 !rounded-button text-lg font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">
+Submit Secure Referral
+</button>
+</form>
+</div>
+<!-- Provider Benefits -->
+<div class="space-y-8">
+<div class="bg-white rounded-2xl p-8 shadow-lg">
+<h3 class="text-2xl font-['Lato'] font-bold text-primary mb-6">Why Partner With Us</h3>
+<div class="space-y-6">
+<div class="flex items-start space-x-4">
+<div class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
+<i class="ri-time-fill text-white"></i>
+</div>
+<div>
+<h4 class="font-semibold text-primary mb-1">Rapid Response</h4>
+<p class="text-gray-600 text-sm">24-hour response time for all referrals with same-day urgent care</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
+<i class="ri-file-text-fill text-white"></i>
+</div>
+<div>
+<h4 class="font-semibold text-primary mb-1">Detailed Reporting</h4>
+<p class="text-gray-600 text-sm">Comprehensive treatment reports and progress updates</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
+<i class="ri-shield-check-fill text-white"></i>
+</div>
+<div>
+<h4 class="font-semibold text-primary mb-1">HIPAA Compliance</h4>
+<p class="text-gray-600 text-sm">Full compliance with all privacy and security regulations</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
+<i class="ri-heart-pulse-fill text-white"></i>
+</div>
+<div>
+<h4 class="font-semibold text-primary mb-1">Medicare Coverage</h4>
+<p class="text-gray-600 text-sm">Expert navigation of Medicare requirements and approvals</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-gradient-to-br from-primary to-secondary rounded-2xl p-8 text-white">
+<h3 class="text-2xl font-['Lato'] font-bold mb-4">Join Our Provider Network</h3>
+<p class="mb-6 opacity-90">
+Become a preferred partner and gain access to exclusive resources, training, and priority support.
+</p>
+<button class="bg-white text-primary px-8 py-3 !rounded-button font-semibold hover:bg-gray-100 transition-colors whitespace-nowrap">
+Apply Now
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Patient Testimonials -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-['Lato'] font-bold text-primary mb-6">Patient Success Stories</h2>
+<p class="text-xl text-gray-600">Real results from real patients who chose mobile wound care</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-gray-50 rounded-2xl p-8">
+<div class="flex items-center space-x-4 mb-6">
+<img src="https://readdy.ai/api/search-image?query=elderly%20woman%20patient%20smiling%20confidently%20after%20successful%20wound%20treatment%2C%20natural%20lighting%2C%20professional%20healthcare%20photography%2C%20realistic%20portrait%20style%20with%20warm%20expression&width=80&height=80&seq=patient001&orientation=squarish"
+alt="Patient" class="w-16 h-16 rounded-full object-cover">
+<div>
+<h4 class="font-['Lato'] font-bold text-primary">Margaret Thompson</h4>
+<p class="text-sm text-gray-600">Diabetic Ulcer Patient</p>
+</div>
+</div>
+<p class="text-gray-700 mb-6 italic">
+"After 8 weeks of non-healing, Dr. Curtis's team healed my diabetic foot ulcer in just 3 weeks with allograft therapy. The home visits were so convenient!"
+</p>
+<div class="flex text-yellow-400">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+</div>
+</div>
+<div class="bg-gray-50 rounded-2xl p-8">
+<div class="flex items-center space-x-4 mb-6">
+<img src="https://readdy.ai/api/search-image?query=middle%20aged%20man%20patient%20looking%20satisfied%20and%20healthy%20after%20wound%20care%20treatment%2C%20professional%20medical%20photography%2C%20natural%20lighting%2C%20realistic%20portrait%20with%20confident%20expression&width=80&height=80&seq=patient002&orientation=squarish"
+alt="Patient" class="w-16 h-16 rounded-full object-cover">
+<div>
+<h4 class="font-['Lato'] font-bold text-primary">Robert Martinez</h4>
+<p class="text-sm text-gray-600">Post-Surgical Care</p>
+</div>
+</div>
+<p class="text-gray-700 mb-6 italic">
+"The mobile wound care team provided excellent post-surgical care. Their expertise and compassionate approach made all the difference in my recovery."
+</p>
+<div class="flex text-yellow-400">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+</div>
+</div>
+<div class="bg-gray-50 rounded-2xl p-8">
+<div class="flex items-center space-x-4 mb-6">
+<img src="https://readdy.ai/api/search-image?query=elderly%20woman%20patient%20with%20family%20caregiver%20both%20smiling%20after%20successful%20wound%20healing%20treatment%2C%20professional%20healthcare%20photography%2C%20natural%20warm%20lighting%2C%20realistic%20portrait&width=80&height=80&seq=patient003&orientation=squarish"
+alt="Patient" class="w-16 h-16 rounded-full object-cover">
+<div>
+<h4 class="font-['Lato'] font-bold text-primary">Dorothy Chen</h4>
+<p class="text-sm text-gray-600">Pressure Ulcer Treatment</p>
+</div>
+</div>
+<p class="text-gray-700 mb-6 italic">
+"As a caregiver, having wound care specialists come to our home was invaluable. Mom's pressure ulcer healed completely with their advanced treatments."
+</p>
+<div class="flex text-yellow-400">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Banner -->
+<section class="py-20 bg-gradient-to-r from-primary to-secondary">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-4xl lg:text-5xl font-['Lato'] font-bold text-white mb-6">
+Need Expert Wound Care at Home?
+</h2>
+<p class="text-xl text-white/90 mb-10 max-w-3xl mx-auto">
+Don't let wounds compromise your quality of life. Our mobile wound care specialists are ready to bring
+advanced treatment directly to you with Medicare-covered allograft therapy.
+</p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+<button class="bg-white text-primary px-10 py-4 !rounded-button text-lg font-bold hover:bg-gray-100 transition-colors whitespace-nowrap">
+Request Home Visit
+</button>
+<button class="border-2 border-white text-white px-10 py-4 !rounded-button text-lg font-bold hover:bg-white hover:text-primary transition-colors whitespace-nowrap">
+Refer a Patient
+</button>
+<div class="flex items-center space-x-3 text-white">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-phone-fill text-xl"></i>
+</div>
+<span class="text-lg font-semibold">(215) 555-CARE</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary text-white py-16">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid md:grid-cols-4 gap-8 mb-12">
+<!-- Logo and Description -->
+<div class="md:col-span-2">
+<div class="flex items-center mb-4">
+<img src="https://static.readdy.ai/image/02fde3b4eac2bf00b6cd4027ed670d09/47e24ea526b3029546f9a5f889a0d9d8.png" alt="Philadelphia Wound Care" class="h-12 w-auto filter brightness-0 invert">
+</div>
+<p class="text-white/80 mb-6 leading-relaxed">
+Advanced mobile wound care and regenerative therapy delivered to your home.
+Medicare-covered treatments with HIPAA-compliant protocols.
+</p>
+<div class="flex space-x-4">
+<a href="#" class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-secondary/80 transition-colors">
+<i class="ri-facebook-fill"></i>
+</a>
+<a href="#" class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-secondary/80 transition-colors">
+<i class="ri-linkedin-fill"></i>
+</a>
+<a href="#" class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-secondary/80 transition-colors">
+<i class="ri-instagram-fill"></i>
+</a>
+</div>
+</div>
+<!-- Quick Links -->
+<div>
+<h4 class="text-lg font-['Lato'] font-bold mb-6">Quick Links</h4>
+<ul class="space-y-3">
+<li><a href="#home" class="text-white/80 hover:text-white transition-colors">Home</a></li>
+<li><a href="#services" class="text-white/80 hover:text-white transition-colors">Services</a></li>
+<li><a href="#providers" class="text-white/80 hover:text-white transition-colors">For Providers</a></li>
+<li><a href="#resources" class="text-white/80 hover:text-white transition-colors">Patient Resources</a></li>
+<li><a href="#contact" class="text-white/80 hover:text-white transition-colors">Contact</a></li>
+</ul>
+</div>
+<!-- Contact Info -->
+<div>
+<h4 class="text-lg font-['Lato'] font-bold mb-6">Contact Info</h4>
+<div class="space-y-4">
+<div class="flex items-center space-x-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-phone-fill"></i>
+</div>
+<span class="text-white/80">(215) 555-CARE</span>
+</div>
+<div class="flex items-center space-x-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-mail-fill"></i>
+</div>
+<span class="text-white/80">info@philawoundcare.com</span>
+</div>
+<div class="flex items-center space-x-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-fax-fill"></i>
+</div>
+<span class="text-white/80">(215) 555-3299</span>
+</div>
+<div class="flex items-start space-x-3">
+<div class="w-5 h-5 flex items-center justify-center mt-1">
+<i class="ri-map-pin-fill"></i>
+</div>
+<span class="text-white/80">Serving Philadelphia, Montgomery, Bucks, Delaware & Chester Counties</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Bar -->
+<div class="border-t border-white/20 pt-8 flex flex-col md:flex-row justify-between items-center">
+<div class="flex flex-wrap gap-6 mb-4 md:mb-0">
+<a href="#" class="text-white/60 hover:text-white transition-colors text-sm">Privacy Policy</a>
+<a href="#" class="text-white/60 hover:text-white transition-colors text-sm">HIPAA Notice</a>
+<a href="#" class="text-white/60 hover:text-white transition-colors text-sm">Terms of Service</a>
+</div>
+<div class="text-white/60 text-sm">
+© 2024 Philadelphia Wound Care, LLC. All rights reserved.
+</div>
+</div>
+<!-- Emergency Call Button -->
+<div class="text-center mt-8">
+<button class="bg-secondary text-white px-8 py-3 !rounded-button font-bold hover:bg-secondary/90 transition-colors whitespace-nowrap">
+<div class="flex items-center space-x-2">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-phone-fill"></i>
+</div>
+<span>Call Now for Urgent Care</span>
+</div>
+</button>
+</div>
+</div>
+</footer>
+<!-- Mobile Chat Modal -->
+<div id="mobile-chat-modal" class="lg:hidden fixed inset-0 z-50 bg-black/50 opacity-0 invisible transition-all duration-300">
+<div class="absolute bottom-0 left-0 right-0 bg-white rounded-t-2xl max-h-[80vh] overflow-hidden">
+<!-- Chat Header -->
+<div class="bg-primary text-white p-4 flex items-center justify-between">
+<div class="flex items-center space-x-3">
+<div class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center">
+<i class="ri-robot-2-fill text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold">AI Wound Care Assistant</h3>
+<div class="flex items-center space-x-2 text-sm opacity-90">
+<div class="w-2 h-2 bg-green-400 rounded-full pulse-dot"></div>
+<span>Online & HIPAA Secure</span>
+</div>
+</div>
+</div>
+<button id="close-mobile-chat" class="w-8 h-8 flex items-center justify-center">
+<i class="ri-close-line text-xl"></i>
+</button>
+</div>
+<!-- Chat Messages -->
+<div class="p-4 space-y-4 h-80 overflow-y-auto bg-gray-50">
+<div class="chat-message">
+<div class="bg-gray-200 rounded-lg p-3 max-w-xs">
+<p class="text-sm">Hello! I'm here to help with your wound care needs. Can I assist you today?</p>
+</div>
+</div>
+</div>
+<!-- Chat Input -->
+<div class="p-4 border-t border-gray-200">
+<div class="flex space-x-2">
+<input type="text" placeholder="Type your message..." class="flex-1 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-secondary">
+<button class="bg-secondary text-white px-4 py-2 !rounded-button hover:bg-secondary/90 transition-colors">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-send-plane-fill"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script id="navigation-script">
+document.addEventListener('DOMContentLoaded', function() {
+const navToggle = document.getElementById('nav-toggle');
+const navOverlay = document.getElementById('nav-overlay');
+navToggle.addEventListener('click', function() {
+navOverlay.classList.toggle('opacity-0');
+navOverlay.classList.toggle('invisible');
+});
+navOverlay.addEventListener('click', function(e) {
+if (e.target === navOverlay) {
+navOverlay.classList.add('opacity-0');
+navOverlay.classList.add('invisible');
+}
+});
+});
+</script>
+<script id="mobile-chat-script">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileChatToggle = document.getElementById('mobile-chat-toggle');
+const mobileChatModal = document.getElementById('mobile-chat-modal');
+const closeMobileChat = document.getElementById('close-mobile-chat');
+mobileChatToggle.addEventListener('click', function() {
+mobileChatModal.classList.remove('opacity-0', 'invisible');
+});
+closeMobileChat.addEventListener('click', function() {
+mobileChatModal.classList.add('opacity-0', 'invisible');
+});
+mobileChatModal.addEventListener('click', function(e) {
+if (e.target === mobileChatModal) {
+mobileChatModal.classList.add('opacity-0', 'invisible');
+}
+});
+});
+</script>
+<script id="smooth-scroll-script">
+document.addEventListener('DOMContentLoaded', function() {
+const links = document.querySelectorAll('a[href^="#"]');
+links.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const target = document.querySelector(this.getAttribute('href'));
+if (target) {
+target.scrollIntoView({
+behavior: 'smooth',
+block: 'start'
+});
+}
+});
+});
+});
+</script>
+<script id="scroll-animations-script">
+document.addEventListener('DOMContentLoaded', function() {
+const observerOptions = {
+threshold: 0.1,
+rootMargin: '0px 0px -50px 0px'
+};
+const observer = new IntersectionObserver(function(entries) {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.style.opacity = '1';
+entry.target.style.transform = 'translateY(0)';
+}
+});
+}, observerOptions);
+const animatedElements = document.querySelectorAll('.service-card, .hexagon');
+animatedElements.forEach(el => {
+el.style.opacity = '0';
+el.style.transform = 'translateY(20px)';
+el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+observer.observe(el);
+});
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'sEVS6La6QTHJStO38A095Q';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
